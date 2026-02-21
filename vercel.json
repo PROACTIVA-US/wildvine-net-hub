@@ -1,0 +1,11 @@
+{
+  "buildCommand": "",
+  "outputDirectory": "public",
+  "rewrites": [
+    { "source": "/property/:path*", "destination": "https://property-manager-proactiva.vercel.app/property/:path*" },
+    { "source": "/teach", "destination": "https://teach-assist-proactiva.vercel.app/teach" },
+    { "source": "/teach/:path*", "destination": "https://teach-assist-proactiva.vercel.app/teach/:path*" },
+    { "source": "/shanieholman", "destination": "https://teach-assist-proactiva.vercel.app/teach/shanieholman" },
+    { "source": "/shanieholman/:path*", "destination": "https://teach-assist-proactiva.vercel.app/teach/shanieholman/:path*" }
+  ]
+}
